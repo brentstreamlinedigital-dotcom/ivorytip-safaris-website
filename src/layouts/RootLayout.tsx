@@ -535,7 +535,7 @@ export default function RootLayout() {
                 <div className="mx-auto w-16 h-16 rounded-full bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
-                <h3 className="font-display text-3xl font-bold text-white uppercase tracking-tight">Inquiry Submitted</h3>
+                <h3 className="font-sans text-3xl font-bold text-white uppercase tracking-tight">Inquiry Submitted</h3>
                 <p className="text-stone-300 text-sm max-w-md mx-auto leading-relaxed">
                   Thank you for your draft request, <strong className="text-white">{inquiryForm.name}</strong>. A professional hunter and custom itinerary manager will contact you at <strong className="text-amber-200">{inquiryForm.email}</strong> within 12 hours with a bespoke proposal.
                 </p>
@@ -627,7 +627,7 @@ export default function RootLayout() {
                     <div>
                       <div className="border-b border-white/10 pb-6 mb-8 text-left">
                         <span className="text-xs uppercase tracking-widest text-amber-200">Luxury Booking Draft</span>
-                        <h3 className="font-sans text-2xl md:text-3xl font-bold text-white mt-1">Review Your Exclusive Hunt</h3>
+                        <h3 className="font-sans text-2xl md:text-3xl font-bold text-white uppercase tracking-tight mt-1">Review Your Exclusive Hunt</h3>
                         
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-4 bg-black/25 p-4 rounded-lg text-xs font-mono">
                           <div>
@@ -650,7 +650,7 @@ export default function RootLayout() {
                       </div>
 
                       <form onSubmit={handleBookingSubmit} className="space-y-6 text-left">
-                        <h4 className="text-xs uppercase tracking-[0.2em] font-semibold text-stone-400 font-serif">Hunter & Guest Registry</h4>
+                        <h4 className="text-xs uppercase tracking-[0.2em] font-semibold text-stone-400 font-sans">Hunter & Guest Registry</h4>
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                           <div className="flex flex-col gap-2">
                             <label className="text-[10px] uppercase font-bold tracking-widest text-amber-200">Full Name</label>
@@ -723,14 +723,14 @@ export default function RootLayout() {
                 <div className="space-y-6 text-left">
                   <div className="border-b border-white/10 pb-4">
                     <span className="text-xs uppercase tracking-widest text-amber-200">Wilderness Expeditions</span>
-                    <h3 className="font-sans text-3xl font-bold text-white mt-1">Our Premium Safari Tiers</h3>
+                    <h3 className="font-sans text-2xl md:text-3xl font-bold text-white uppercase tracking-tight mt-1">Our Premium Safari Tiers</h3>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                     {["Luxury 1:1 Safari", "Private Group Expedition", "Companion Observer Program"].map((type, idx) => (
                       <div key={idx} className="bg-black/20 border border-white/5 rounded-xl p-6 space-y-4 flex flex-col justify-between">
                         <div className="space-y-3">
                           <Compass className="w-8 h-8 text-amber-400" />
-                          <h4 className="font-serif text-lg font-bold text-white uppercase">{type}</h4>
+                          <h4 className="font-sans text-lg font-bold text-white uppercase">{type}</h4>
                           <p className="text-stone-400 text-xs leading-relaxed font-light">
                             Our customized options are tailored for perfect comfort, private PH guiding layout, or family-based luxury lodges.
                           </p>
@@ -754,7 +754,7 @@ export default function RootLayout() {
                 <div className="space-y-6 text-left">
                   <div className="border-b border-white/10 pb-4">
                     <span className="text-xs uppercase tracking-widest text-amber-200">Accommodations</span>
-                    <h3 className="font-sans text-3xl font-bold text-white mt-1">Signature Lodges</h3>
+                    <h3 className="font-sans text-2xl md:text-3xl font-bold text-white uppercase tracking-tight mt-1">Signature Lodges</h3>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {LODGES_LIST.map((l, idx) => (
@@ -762,7 +762,7 @@ export default function RootLayout() {
                         <img src={l.heroImage} alt={l.name} className="w-full h-48 object-cover" />
                         <div className="p-6 space-y-4 flex-1 flex flex-col justify-between">
                           <div className="space-y-2">
-                            <h4 className="font-serif text-base font-bold text-white uppercase">{l.name}</h4>
+                            <h4 className="font-sans text-base font-bold text-white uppercase">{l.name}</h4>
                             <p className="text-[11px] text-stone-400 leading-relaxed font-light">{l.tagline}</p>
                           </div>
                           <button 
@@ -785,7 +785,7 @@ export default function RootLayout() {
                 <div className="space-y-6 text-left">
                   <div className="border-b border-white/10 pb-4">
                     <span className="text-xs uppercase tracking-widest text-amber-200">Wilderness Craft</span>
-                    <h3 className="font-sans text-3xl font-bold text-white mt-1">Bespoke Stalk & Photography Services</h3>
+                    <h3 className="font-sans text-2xl md:text-3xl font-bold text-white uppercase tracking-tight mt-1">Bespoke Stalk & Photography Services</h3>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {[
@@ -797,7 +797,7 @@ export default function RootLayout() {
                       <div key={idx} className="bg-black/20 border border-white/5 rounded-xl p-6 flex gap-4">
                         <item.icon className="w-8 h-8 text-amber-400 shrink-0" />
                         <div className="space-y-2">
-                          <h4 className="font-serif text-sm font-bold text-white uppercase">{item.title}</h4>
+                          <h4 className="font-sans text-sm font-bold text-white uppercase">{item.title}</h4>
                           <p className="text-[11px] text-stone-400 leading-relaxed font-light">{item.desc}</p>
                         </div>
                       </div>
@@ -836,7 +836,7 @@ export default function RootLayout() {
                 <div className="border-b border-white/10 pb-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
                   <div className="text-left">
                     <span className="text-xs uppercase tracking-widest text-amber-200">Catalog Access</span>
-                    <h3 className="font-sans text-2xl md:text-3xl font-bold text-white mt-1">2026 Hunting Price List</h3>
+                    <h3 className="font-sans text-2xl md:text-3xl font-bold text-white uppercase tracking-tight mt-1">2026 Hunting Price List</h3>
                   </div>
                   {isPricingUnlocked && (
                     <button
@@ -939,7 +939,7 @@ export default function RootLayout() {
                   >
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4 bg-gradient-to-r from-amber-950/20 to-black/40 border border-amber-500/20 rounded-xl p-5 md:p-6 text-left border-solid">
                       <div className="space-y-2">
-                        <h4 className="text-xs uppercase font-bold tracking-widest text-amber-400 flex items-center gap-1.5 font-serif">
+                        <h4 className="text-xs uppercase font-bold tracking-widest text-amber-400 flex items-center gap-1.5 font-sans">
                           <Clock className="w-4 h-4 text-amber-400" />
                           Daily Hunting Rates
                         </h4>
@@ -1091,35 +1091,35 @@ export default function RootLayout() {
               <Link 
                 to="/about" 
                 onClick={() => setIsMenuOpen(false)} 
-                className="font-serif text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
+                className="font-sans text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
               >
                 About
               </Link>
               <Link 
                 to="/lodges" 
                 onClick={() => setIsMenuOpen(false)} 
-                className="font-serif text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
+                className="font-sans text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
               >
                 The Lodges
               </Link>
               <Link 
                 to="/packages" 
                 onClick={() => setIsMenuOpen(false)} 
-                className="font-serif text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
+                className="font-sans text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
               >
                 Packages
               </Link>
               <Link 
                 to="/gallery" 
                 onClick={() => setIsMenuOpen(false)} 
-                className="font-serif text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
+                className="font-sans text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
               >
                 Gallery
               </Link>
               <Link 
                 to="/blog" 
                 onClick={() => setIsMenuOpen(false)} 
-                className="font-serif text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
+                className="font-sans text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
               >
                 Stories
               </Link>
@@ -1127,7 +1127,7 @@ export default function RootLayout() {
               <Link 
                 to="/contact" 
                 onClick={() => setIsMenuOpen(false)} 
-                className="font-serif text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
+                className="font-sans text-3xl sm:text-4xl font-bold text-white hover:text-amber-200 uppercase tracking-wider transition-colors"
               >
                 Contact Us
               </Link>

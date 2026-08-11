@@ -22,7 +22,7 @@ export async function submitForm(payload: FormPayload): Promise<boolean> {
   const data = {
     ...payload,
     timestamp,
-    recipientEmail: "ivorytipsafaris.info@gmail.com"
+    recipientEmail: "ivorytip.info@gmail.com"
   };
 
   // 1. Check for a custom Webhook URL configured in Vite environment variables

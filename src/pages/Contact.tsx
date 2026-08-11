@@ -291,7 +291,7 @@ export default function Contact() {
 
           {/* Guidelines and Response Time SLA */}
           <div className="bg-black/20 border border-white/5 rounded-2xl p-6 text-left space-y-4 border-solid">
-            <h4 className="text-xs uppercase tracking-widest text-amber-200 font-bold flex items-center gap-1.5">
+            <h4 className="font-sans text-xs uppercase tracking-widest text-amber-200 font-bold flex items-center gap-1.5">
               <Clock className="w-4.5 h-4.5 text-amber-400" />
               Response SLA
             </h4>

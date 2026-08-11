@@ -529,12 +529,12 @@ export default function Home() {
                         {step.stepNumber}
                       </div>
                       <div className="text-left">
-                        <h4 className="font-sans text-base md:text-lg font-bold text-white uppercase tracking-wider">{step.title}</h4>
-                        <span className="text-[10px] text-amber-200/60 uppercase font-mono font-medium sm:hidden block mt-0.5">{step.duration}</span>
+                        <h4 className="font-sans text-base md:text-lg font-bold text-white tracking-wider">{step.title}</h4>
+                        <span className="text-[10px] text-amber-200/60 font-mono font-medium sm:hidden block mt-0.5">{step.duration}</span>
                       </div>
                     </div>
                     <div className="flex items-center gap-3">
-                      <span className="text-[10px] text-amber-200/60 uppercase font-mono font-medium hidden sm:block shrink-0">{step.duration}</span>
+                      <span className="text-[10px] text-amber-200/60 font-mono font-medium hidden sm:block shrink-0">{step.duration}</span>
                       <ChevronDown className={`w-4 h-4 text-stone-400 transition-transform duration-300 ${isExpanded ? "rotate-180 text-amber-400" : ""}`} />
                     </div>
                   </div>
@@ -617,27 +617,28 @@ export default function Home() {
 
             </div>
 
-            {/* Right: Narrative Description */}
-            <div className="lg:col-span-5 space-y-6">
-              <span className="text-xs uppercase tracking-[0.5em] text-amber-400 font-bold block">The People Behind the Tracks</span>
-              <h3 className="font-sans text-2xl md:text-4xl font-bold text-white uppercase tracking-tight leading-tight">
-                An Intimate Family Welcoming
-              </h3>
-              <div className="h-0.5 w-16 bg-amber-500/50 rounded" />
-              <p className="text-stone-300 text-xs md:text-sm font-light leading-relaxed">
-                At Ivorytip Safaris, we do not operate a corporate resort. As hunting outfitters in South Africa, we host bespoke walk-and-stalk hunting trips tailored to single private parties. Andre Crous guides our fair-chase hunts on foot, utilizing years of experience in the Eastern Cape bushveld. Jenna Crous orchestrates the lodge hospitality, home-cooked local cuisine, and fireside campfire evenings.
-              </p>
-              <p className="text-stone-400 text-xs md:text-sm font-light leading-relaxed">
-                You walk the Eastern Cape terrain with guides who know every ridge and riverbed, and you return to host tables built on trust, laughter, and shared stories of the hunt.
-              </p>
-              <div className="pt-2">
-                <Link 
-                  to="/about"
-                  className="btn-shimmer inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-500 text-[#110c08] font-bold py-3.5 px-6 rounded-lg tracking-wider text-xs uppercase cursor-pointer"
-                >
-                  <span>Hear Our Family Story</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
+            <div className="lg:col-span-5 flex flex-col justify-center">
+              <div className="space-y-4">
+                <span className="text-xs uppercase tracking-[0.5em] text-amber-400 font-bold block">The People Behind the Tracks</span>
+                <h3 className="font-sans text-2xl md:text-4xl font-bold text-white uppercase tracking-tight leading-tight">
+                  An Intimate Family Welcoming
+                </h3>
+                <div className="h-0.5 w-16 bg-amber-500/50 rounded" />
+                <p className="text-stone-300 text-xs md:text-sm font-light leading-relaxed">
+                  At Ivorytip Safaris, we do not operate a corporate resort. As hunting outfitters in South Africa, we host bespoke walk-and-stalk hunting trips tailored to single private parties. Andre Crous guides our fair-chase hunts on foot, utilizing years of experience in the Eastern Cape bushveld. Jenna Crous orchestrates the lodge hospitality, home-cooked local cuisine, and fireside campfire evenings.
+                </p>
+                <p className="text-stone-400 text-xs md:text-sm font-light leading-relaxed">
+                  You walk the Eastern Cape terrain with guides who know every ridge and riverbed, and you return to host tables built on trust, laughter, and shared stories of the hunt.
+                </p>
+                <div>
+                  <Link 
+                    to="/about"
+                    className="btn-shimmer inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-500 text-[#110c08] font-bold py-3.5 px-6 rounded-lg tracking-wider text-xs uppercase cursor-pointer mt-2"
+                  >
+                    <span>Hear Our Family Story</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
               </div>
             </div>
 
