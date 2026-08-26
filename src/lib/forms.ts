@@ -27,7 +27,8 @@ export async function submitForm(payload: FormPayload): Promise<boolean> {
 
   // 1. Check for a custom Webhook URL configured in Vite environment variables
   // e.g., VITE_FORM_WEBHOOK_URL=https://script.google.com/macros/s/XXXXX/exec
-  const webhookUrl = (import.meta.env.VITE_FORM_WEBHOOK_URL || "https://script.google.com/macros/s/AKfycbwmTwoLMCF53AFXQr7AhkUzJ9FmrQSOhLHQ3nWnEMMMugbBieAAOw3KeYvzJQIl-OYf/exec").trim();
+  // Cast import.meta to any because tsconfig does not load Vite's client types directly
+  const webhookUrl = ((import.meta as any).env.VITE_FORM_WEBHOOK_URL || "https://script.google.com/macros/s/AKfycbwmTwoLMCF53AFXQr7AhkUzJ9FmrQSOhLHQ3nWnEMMMugbBieAAOw3KeYvzJQIl-OYf/exec").trim();
 
   try {
     const response = await fetch(webhookUrl, {

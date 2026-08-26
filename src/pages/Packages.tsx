@@ -31,7 +31,7 @@ const flipVariants = {
     scale: 1,
     transition: {
       duration: 0.5,
-      ease: "easeOut"
+      ease: "easeOut" as const
     }
   },
   exit: (dir: number) => ({
@@ -40,7 +40,7 @@ const flipVariants = {
     scale: 0.95,
     transition: {
       duration: 0.4,
-      ease: "easeIn"
+      ease: "easeIn" as const
     }
   })
 };
@@ -53,7 +53,7 @@ interface SpeciesSelection {
 const CALCULATOR_SPECIES = [
   { species: "Greater Kudu Bull", price: 2950 },
   { species: "Cape Buffalo Bull", price: 10000 },
-  { species: "Kalahari Gemsbuck (Oryx)", price: 2000 },
+  { species: "Sable Antelope", price: 6000 },
   { species: "Cape Eland", price: 3900 },
   { species: "Common Impala", price: 450 },
   { species: "Mountain Zebra", price: 1300 },
@@ -61,7 +61,6 @@ const CALCULATOR_SPECIES = [
   { species: "Limpopo Bushbuck", price: 900 },
   { species: "Warthog", price: 450 },
   { species: "Nyala Bull", price: 2500 },
-  { species: "Sable Antelope", price: 6000 },
   { species: "Springbuck", price: 450 }
 ];
 
@@ -149,6 +148,28 @@ export default function Packages() {
         "Trophy Dip, Pack & Shipping"
       ],
       tag: "Ultimate Safari"
+    },
+    {
+      id: "4",
+      title: "Video & Photo Package",
+      price: "$1,300 - $2,800",
+      rate2to1: "Based on hunting days",
+      bonusNote: "Capture your lifetime memories",
+      duration: "Full duration of your safari",
+      lodge: "Kikuyu or Emanzini Lodge",
+      species: "Professional videography & photography tracking your stalks",
+      features: [
+        "Dedicated cameraman following your stalks",
+        "High-definition video recording of your hunts",
+        "Professional edit with music, overlays and highlights",
+        "High-resolution digital photo album of wildlife & scenery",
+        "Raw footage delivered on USB drive / digital download"
+      ],
+      excluded: [
+        "Custom drone aerial footage (additional permits required)",
+        "Hard-copy photo book printing (available upon request)"
+      ],
+      tag: "Media Package"
     }
   ];
 
@@ -248,7 +269,7 @@ export default function Packages() {
           </button>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
           {packages.map((pkg, idx) => (
             <div
               key={pkg.id}
@@ -271,29 +292,40 @@ export default function Packages() {
                       {pkg.tag}
                     </span>
                   )}
-                  <h3 className="font-sans text-xl md:text-2xl font-bold text-white leading-tight uppercase">
+                  <h3 className="font-sans text-xl md:text-2xl font-bold text-white leading-tight uppercase min-h-[3.5rem]">
                     {pkg.title}
                   </h3>
-                  <div className="flex flex-col gap-1.5 mt-4">
-                    <div className="flex justify-between items-baseline">
-                      <span className="text-2xl md:text-3xl font-bold text-amber-400 font-mono">{pkg.price}</span>
-                      <span className="text-[9px] text-stone-400 uppercase font-bold tracking-wider">1:1 Hunter / PH</span>
+                  {pkg.id === "4" ? (
+                    <div className="flex flex-col gap-1.5 mt-4">
+                      <div className="flex justify-between items-baseline">
+                        <span className="text-2xl md:text-3xl font-bold text-amber-400 font-mono">{pkg.price}</span>
+                      </div>
+                      <div className="flex justify-between items-baseline border-t border-white/5 pt-1.5 min-h-[2.5rem]">
+                        <span className="text-[9px] text-stone-400 uppercase font-bold tracking-wider">{pkg.rate2to1}</span>
+                      </div>
                     </div>
-                    <div className="flex justify-between items-baseline border-t border-white/5 pt-1.5">
-                      <span className="text-xl md:text-2xl font-bold text-amber-400/80 font-mono">{pkg.rate2to1}</span>
-                      <span className="text-[9px] text-stone-500 uppercase font-bold tracking-wider">2:1 Hunter / PH</span>
+                  ) : (
+                    <div className="flex flex-col gap-1.5 mt-4">
+                      <div className="flex justify-between items-baseline">
+                        <span className="text-2xl md:text-3xl font-bold text-amber-400 font-mono">{pkg.price}</span>
+                        <span className="text-[9px] text-stone-400 uppercase font-bold tracking-wider">1:1 Hunter / PH</span>
+                      </div>
+                      <div className="flex justify-between items-baseline border-t border-white/5 pt-1.5">
+                        <span className="text-xl md:text-2xl font-bold text-amber-400/80 font-mono">{pkg.rate2to1}</span>
+                        <span className="text-[9px] text-stone-500 uppercase font-bold tracking-wider">2:1 Hunter / PH</span>
+                      </div>
+                      <span className="text-[9px] text-stone-600 font-light block">Per person</span>
                     </div>
-                    <span className="text-[9px] text-stone-600 font-light block">Per person</span>
-                  </div>
+                  )}
                   {pkg.bonusNote && (
                     <div className="mt-3 px-3 py-1.5 bg-amber-500/10 border border-amber-500/20 rounded text-[9px] text-amber-300 font-bold uppercase tracking-wide">
                       🎁 {pkg.bonusNote}
                     </div>
                   )}
                 </div>
-
+ 
                 <div className="h-px bg-white/10" />
-
+ 
                 <div className="space-y-3">
                   <div className="flex items-center gap-2 text-xs text-stone-300 font-medium">
                     <Clock className="w-4 h-4 text-amber-400 shrink-0" />
@@ -304,11 +336,13 @@ export default function Packages() {
                     <span>Lodge: {pkg.lodge}</span>
                   </div>
                   <div className="bg-black/35 p-3 rounded border border-amber-900/10 mt-2 border-solid">
-                    <span className="text-[9px] uppercase text-amber-400 font-bold tracking-wider block mb-1">Included Trophies:</span>
+                    <span className="text-[9px] uppercase text-amber-400 font-bold tracking-wider block mb-1">
+                      {pkg.id === "4" ? "Package Details:" : "Included Trophies:"}
+                    </span>
                     <p className="text-xs text-amber-100 font-medium font-mono leading-relaxed">{pkg.species}</p>
                   </div>
                 </div>
-
+ 
                 {/* Included */}
                 <div className="space-y-2 pt-1">
                   <span className="text-[9px] uppercase tracking-wider text-stone-400 font-bold block">Included</span>
@@ -319,7 +353,7 @@ export default function Packages() {
                     </div>
                   ))}
                 </div>
-
+ 
                 {/* Excluded */}
                 <div className="space-y-2 pt-1 border-t border-white/5">
                   <span className="text-[9px] uppercase tracking-wider text-stone-500 font-bold block">Not Included</span>
@@ -331,48 +365,68 @@ export default function Packages() {
                   ))}
                 </div>
               </div>
-
-              <div className="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-white/5">
-                <button
-                  onClick={() => {
-                    setInquiryForm({
-                      name: "",
-                      email: "",
-                      package: pkg.title,
-                      lodge: pkg.lodge,
-                      message: `Inquiring about package: ${pkg.title}.`
-                    });
-                    handleNavClick("cta-section");
-                  }}
-                  className={`py-3 rounded-lg uppercase text-[10px] tracking-wider font-bold cursor-pointer transition-colors text-center ${
-                    pkg.featured
-                      ? "bg-amber-400 hover:bg-amber-500 text-[#110c08]"
-                      : "bg-white/5 hover:bg-white/10 text-white border border-white/10"
-                  }`}
-                >
-                  Inquire
-                </button>
-                <Link
-                  to={`/itinerary/${pkg.id}`}
-                  className="py-3 rounded-lg uppercase text-[10px] tracking-wider font-bold transition-all border border-amber-500/20 hover:border-amber-400 text-amber-200 hover:text-amber-100 bg-black/35 hover:bg-amber-400/5 text-center flex items-center justify-center border-solid"
-                >
-                  Full Itinerary
-                </Link>
+ 
+              <div className="mt-8 pt-6 border-t border-white/5">
+                {pkg.id === "4" ? (
+                  <button
+                    onClick={() => {
+                      setInquiryForm({
+                        name: "",
+                        email: "",
+                        package: pkg.title,
+                        lodge: pkg.lodge,
+                        message: `Inquiring about package: ${pkg.title}.`
+                      });
+                      handleNavClick("cta-section");
+                    }}
+                    className="w-full py-3 rounded-lg uppercase text-[10px] tracking-wider font-bold cursor-pointer transition-colors text-center bg-white/5 hover:bg-white/10 text-white border border-white/10"
+                  >
+                    Inquire About Media
+                  </button>
+                ) : (
+                  <div className="grid grid-cols-2 gap-4">
+                    <button
+                      onClick={() => {
+                        setInquiryForm({
+                          name: "",
+                          email: "",
+                          package: pkg.title,
+                          lodge: pkg.lodge,
+                          message: `Inquiring about package: ${pkg.title}.`
+                        });
+                        handleNavClick("cta-section");
+                      }}
+                      className={`py-3 rounded-lg uppercase text-[10px] tracking-wider font-bold cursor-pointer transition-colors text-center ${
+                        pkg.featured
+                          ? "bg-amber-400 hover:bg-amber-500 text-[#110c08]"
+                          : "bg-white/5 hover:bg-white/10 text-white border border-white/10"
+                      }`}
+                    >
+                      Inquire
+                    </button>
+                    <Link
+                      to={`/itinerary/${pkg.id}`}
+                      className="py-3 rounded-lg uppercase text-[10px] tracking-wider font-bold transition-all border border-amber-500/20 hover:border-amber-400 text-amber-200 hover:text-amber-100 bg-black/35 hover:bg-amber-400/5 text-center flex items-center justify-center border-solid"
+                    >
+                      Full Itinerary
+                    </Link>
+                  </div>
+                )}
               </div>
             </div>
           ))}
         </div>
-
+ 
         {/* Build Your Own — 4th option */}
         <div className="mt-12 bg-gradient-to-br from-[#0f0b08] to-[#1a120c] border border-amber-900/20 rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="space-y-3 max-w-2xl">
             <span className="text-[10px] uppercase font-bold tracking-widest text-amber-400 block">Tailor-Made</span>
             <h3 className="font-sans text-2xl md:text-3xl font-bold text-white uppercase tracking-tight">Build Your Own Safari</h3>
             <p className="text-stone-400 text-sm font-light leading-relaxed">
-              Choose from our full 70+ species price list. As premier hunting outfitters in South Africa, we design custom hunting trips in South Africa, Botswana, Namibia, and Zimbabwe. Daily rates are <span className="text-amber-300 font-medium">$380/day (1:1)</span> or <span className="text-amber-300 font-medium">$300/day per client (2:1)</span>. Andre will build a custom itinerary around your target species and budget.
+              Choose from our full 70+ species price list. As premier hunting outfitters in South Africa, we design custom hunting trips in South Africa, Botswana, Namibia, and Zimbabwe. Daily rates for hunts in South Africa are <span className="text-amber-300 font-medium">$380/day (1:1)</span> or <span className="text-amber-300 font-medium">$300/day per client (2:1)</span>. For bookings outside South Africa, in the other three countries, day rates will be confirmed once an enquiry is made. Andre will build a custom itinerary around your target species and budget.
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
-              {["Cape Buffalo", "Greater Kudu", "Sable", "Eland", "Oryx", "Zebra", "Waterbuck", "+ 60 more"].map(s => (
+              {["Cape Buffalo", "Greater Kudu", "Sable", "Eland", "Bushbuck", "Zebra", "Waterbuck", "+ 60 more"].map(s => (
                 <span key={s} className="text-[9px] bg-white/5 border border-white/10 text-stone-400 px-2 py-1 rounded font-mono uppercase">{s}</span>
               ))}
             </div>

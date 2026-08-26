@@ -15,7 +15,8 @@ import {
   ChevronRight,
   Maximize2,
   X,
-  Layers
+  Layers,
+  Compass
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { LODGES_LIST, Lodge } from "../data/lodges";

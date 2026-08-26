@@ -78,9 +78,6 @@ const SPECIES_PRICES: SpeciesPrice[] = [
   { species: "Duiker blue", price: "$3,800" },
   { species: "Duiker red", price: "POA" },
   { species: "Fallow deer", price: "$1,400" },
-  { species: "Gemsbuck common", price: "$2,000" },
-  { species: "Gemsbuck golden", price: "POA" },
-  { species: "Gemsbuck red", price: "POA" },
   { species: "Genet small", price: "POA" },
   { species: "Genet large spotted", price: "POA" },
   { species: "Giraffe", price: "$3,500" },
@@ -944,7 +941,7 @@ export default function RootLayout() {
                           Daily Hunting Rates
                         </h4>
                         <p className="text-[11px] text-stone-400 font-light leading-relaxed">
-                          Rates apply per hunting day and include professional hunter services, tracking/skinner teams, hunting vehicles, and luxury camp hospitality.
+                          Rates apply per hunting day (in South Africa) and include professional hunter services, tracking/skinner teams, hunting vehicles, and luxury camp hospitality. For bookings outside South Africa (Botswana, Namibia, and Zimbabwe), day rates will be confirmed once an enquiry is made.
                         </p>
                       </div>
                       <div className="flex flex-col justify-center gap-3 border-t md:border-t-0 md:border-l border-white/10 pt-3 md:pt-0 md:pl-6 text-xs">

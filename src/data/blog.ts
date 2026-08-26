@@ -50,10 +50,10 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: "3",
-    title: "The Ridge Walker: Pursuing Gemsbuck on Rocky Valleys",
-    slug: "ridge-walker-pursuing-gemsbuck-rocky-valleys",
-    summary: "A high-elevation stalk for a majestic Gemsbuck bull, ending with a scenic lunch at the legendary God's Eye overlook.",
-    content: "The Gemsbuck (Oryx) is a true desert specialist, but in the Eastern Cape, they thrive on the high, rocky ridges. Their long, rapier-like horns and striking black-and-white face markings make them one of the most sought-after trophies in South Africa. They are tough, resilient, and possess incredibly sharp eyes that can spot movement from miles away.\n\nOur stalk began near the base of the private valley coordinate and took us up a steep, rocky trail toward God's Eye—our signature lunch spot with a standout view of the entire 10,000-hectare property. We had spotted a mature Gemsbuck bull solitary on a high plateau, standing like a statue against the blue sky.\n\nWe spent two hours ascending the rocky spine of the mountain, fighting the shifting wind. Our boots clicked against the loose slate, and every step had to be carefully placed. Finally, we reached the lip of the plateau, keeping our profile below the skyline. The bull was grazing at 220 yards. The client set up on the shooting sticks, waited for the bull to turn broadside, and made a perfect shot. After securing the trophy, we sat at the God's Eye overlook, enjoying a gourmet lunch prepared by Jenna's kitchen, gazing across the vast landscape we had just climbed. It was the perfect culmination of a hard, rewarding stalk.",
+    title: "The Ridge Walker: Pursuing Sable on Rocky Valleys",
+    slug: "ridge-walker-pursuing-sable-rocky-valleys",
+    summary: "A high-elevation stalk for a majestic Sable bull, ending with a scenic lunch at the legendary God's Eye overlook.",
+    content: "The Sable Antelope is one of the most majestic species in Africa, and in the Eastern Cape, they thrive on the high, rocky ridges. Their curved, scimitar-like horns and striking jet-black coat make them one of the most sought-after trophies in South Africa. They are tough, resilient, and possess incredibly sharp eyes that can spot movement from miles away.\n\nOur stalk began near the base of the private valley coordinate and took us up a steep, rocky trail toward God's Eye—our signature lunch spot with a standout view of the entire 10,000-hectare property. We had spotted a mature Sable bull solitary on a high plateau, standing like a statue against the blue sky.\n\nWe spent two hours ascending the rocky spine of the mountain, fighting the shifting wind. Our boots clicked against the loose slate, and every step had to be carefully placed. Finally, we reached the lip of the plateau, keeping our profile below the skyline. The bull was grazing at 220 yards. The client set up on the shooting sticks, waited for the bull to turn broadside, and made a perfect shot. After securing the trophy, we sat at the God's Eye overlook, enjoying a gourmet lunch prepared by Jenna's kitchen, gazing across the vast landscape we had just climbed. It was the perfect culmination of a hard, rewarding stalk.",
     category: "Safari Life",
     readTime: "5 min read",
     author: "Andre Crous",
@@ -61,7 +61,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "July 28, 2026",
     dateISO: "2026-07-28T10:00:00Z",
     featuredImage: "/assets/story_3.jpg",
-    tags: ["Gemsbuck", "Gods Eye", "Mountain Stalk", "Eastern Cape"],
-    relatedSpecies: ["Gemsbuck Oryx", "Kudu Bull over 55'"]
+    tags: ["Sable", "Gods Eye", "Mountain Stalk", "Eastern Cape"],
+    relatedSpecies: ["Sable Antelope", "Kudu Bull over 55'"]
   }
 ];
