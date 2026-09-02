@@ -583,7 +583,7 @@ export default function Home() {
               <div className="relative rounded-2xl overflow-hidden border border-amber-500/10 p-2 bg-white/[0.01] shadow-xl group lg:translate-y-[-12px] border-solid">
                 <div className="relative h-[280px] sm:h-[360px] md:h-[400px] overflow-hidden rounded-xl">
                   <img 
-                    src="/assets/Andre 1.jpg" 
+                    src="/assets/andre_new.jpeg" 
                     alt="Andre Crous - PH Guide" 
                     className="w-full h-full object-cover brightness-[0.75] group-hover:scale-103 transition-transform duration-700 ease-out"
                     referrerPolicy="no-referrer"
@@ -600,7 +600,7 @@ export default function Home() {
               <div className="relative rounded-2xl overflow-hidden border border-amber-500/10 p-2 bg-white/[0.01] shadow-xl group lg:translate-y-[12px] border-solid">
                 <div className="relative h-[280px] sm:h-[360px] md:h-[400px] overflow-hidden rounded-xl">
                   <img 
-                    src="/assets/Jenna 1.jpg" 
+                    src="/assets/jenna_new.jpeg" 
                     alt="Jenna Crous - Hostess" 
                     className="w-full h-full object-cover brightness-[0.8] group-hover:scale-103 transition-transform duration-700 ease-out"
                     referrerPolicy="no-referrer"
@@ -612,8 +612,6 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-
-
 
             </div>
 
@@ -630,6 +628,20 @@ export default function Home() {
                 <p className="text-stone-400 text-xs md:text-sm font-light leading-relaxed">
                   You walk the Eastern Cape terrain with guides who know every ridge and riverbed, and you return to host tables built on trust, laughter, and shared stories of the hunt.
                 </p>
+
+                {/* Andre & Jenna Combined Badge */}
+                <div className="flex items-center gap-4 p-3 bg-black/40 border border-amber-500/20 rounded-xl backdrop-blur-sm">
+                  <img 
+                    src="/assets/andre_jenna_new.jpeg" 
+                    alt="Andre & Jenna Crous" 
+                    className="w-14 h-14 object-cover rounded-lg border border-amber-500/30 shrink-0"
+                  />
+                  <div className="text-left">
+                    <span className="text-xs font-bold text-white uppercase block">Andre & Jenna Crous</span>
+                    <span className="text-[11px] text-amber-400/90 font-light block">Founders & Hosts of Ivorytip Safaris</span>
+                  </div>
+                </div>
+
                 <div>
                   <Link 
                     to="/about"

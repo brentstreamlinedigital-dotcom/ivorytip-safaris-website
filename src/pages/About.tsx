@@ -47,9 +47,9 @@ export default function About() {
         {/* Background Image Container */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img 
-            src="/assets/about_page_hero.jpg" 
-            alt="About Ivorytip Heritage" 
-            className="w-full h-full object-cover brightness-[0.4] scale-105 origin-center" 
+            src="/assets/andre_jenna_new.jpeg" 
+            alt="About Ivorytip Heritage - Andre & Jenna Crous" 
+            className="w-full h-full object-cover brightness-[0.35] scale-105 origin-center" 
           />
           <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#0d0906] via-[#110c08]/85 to-transparent pointer-events-none z-10" />
           <div className="absolute inset-0 bg-gradient-to-b from-[#110c08]/60 via-transparent to-transparent pointer-events-none z-10" />
@@ -103,11 +103,41 @@ export default function About() {
       {/* Personal Hosts Story Section (Meet Andre & Jenna) */}
       <section className="max-w-7xl mx-auto px-6 lg:px-12 py-24 w-full space-y-24 z-20">
         
+        {/* Founders Spotlight Card: Andre & Jenna Together */}
+        <div className="relative rounded-3xl overflow-hidden border border-amber-500/20 bg-gradient-to-r from-amber-950/20 via-black/40 to-amber-950/20 p-6 md:p-10 shadow-2xl">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-amber-500/20 shadow-xl group">
+              <img 
+                src="/assets/andre_jenna_new.jpeg" 
+                alt="Andre & Jenna Crous - Founders of Ivorytip Safaris" 
+                className="w-full h-80 md:h-[420px] object-cover brightness-[0.85] group-hover:scale-102 transition-transform duration-700"
+              />
+              <div className="absolute bottom-4 left-4 bg-black/85 border border-amber-500/25 px-4 py-2 rounded backdrop-blur-md">
+                <span className="text-[10px] uppercase font-bold tracking-widest text-amber-300 block">The Crous Family</span>
+                <span className="text-xs font-semibold text-white uppercase block mt-0.5">Andre & Jenna Crous</span>
+              </div>
+            </div>
+            <div className="lg:col-span-7 space-y-4 text-left">
+              <span className="text-xs uppercase tracking-[0.4em] text-amber-400 font-bold block">Family Heritage & Trust</span>
+              <h3 className="font-sans text-2xl md:text-4xl font-bold text-white uppercase tracking-tight">
+                Stewards of the Eastern Cape Bushveld
+              </h3>
+              <div className="h-0.5 w-16 bg-amber-500/50 rounded" />
+              <p className="text-stone-300 text-sm leading-relaxed font-light">
+                Ivorytip Safaris was founded on a simple promise: to offer an authentic, respectful hunting safari where every stalk is earned on foot and every evening feels like coming home. Together, Andre and Jenna blend seasoned bushcraft and warm wilderness hospitality into an intimate, unforgettable African journey.
+              </p>
+              <p className="text-stone-400 text-xs md:text-sm leading-relaxed font-light">
+                From early dawn glassing on high ridgelines to the warm boma fires under the Southern Cross, Andre and Jenna personally oversee every facet of your safari to ensure complete privacy, safety, and camaraderie.
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Host 1: Andre Crous */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center text-left">
           <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-amber-500/20 p-2 bg-white/[0.02] shadow-xl group">
             <img 
-              src="/assets/Andre 1.jpg" 
+              src="/assets/andre_new.jpeg" 
               alt="Andre Crous - Professional Hunter" 
               className="w-full h-96 md:h-[500px] object-cover rounded-xl brightness-[0.8] group-hover:scale-102 transition-transform duration-750"
             />
@@ -164,7 +194,7 @@ export default function About() {
           </div>
           <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-amber-500/20 p-2 bg-white/[0.02] shadow-xl group order-1 lg:order-2">
             <img 
-              src="/assets/Jenna 1.jpg" 
+              src="/assets/jenna_new.jpeg" 
               alt="Jenna Crous - Hospitality Host" 
               className="w-full h-96 md:h-[500px] object-cover rounded-xl brightness-[0.85] group-hover:scale-102 transition-transform duration-750"
             />
