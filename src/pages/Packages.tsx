@@ -78,13 +78,12 @@ export default function Packages() {
   const packages = [
     {
       id: "1",
-      title: "The Plains Game Starter",
-      price: "$4,100",
-      rate2to1: "$3,600",
-      bonusNote: "Includes 1 free cull Warthog",
-      duration: "6 Days / 5 Nights",
+      title: "Package 1",
+      price: "$5,000",
+      bonusNote: "Free: 1x Cull Impala, 1x Cull Warthog",
+      duration: "7 Nights Accommodation",
       lodge: "Kikuyu Lodge",
-      species: "1x Impala, 1x Blesbuck, 1x Blue Wildebeest, 1x Warthog",
+      species: "Impala, Blesbuck, Springbuck, Warthog",
       features: [
         "Airport Pick-up & Drop-off (Port Elizabeth)",
         "Dedicated Professional Hunter & Tracker",
@@ -98,17 +97,16 @@ export default function Packages() {
         "International Flights & Travel Insurance",
         "Trophy Dip, Pack & Shipping"
       ],
-      tag: "Introductory Stalk"
+      tag: "Package 1"
     },
     {
       id: "2",
-      title: "The Savanna Classic",
-      price: "$5,900",
-      rate2to1: "$5,300",
-      bonusNote: "Includes 1 free cull Impala or Warthog",
-      duration: "7 Days / 6 Nights",
+      title: "Package 2",
+      price: "$7,000",
+      bonusNote: "Free: 1x Cull Impala, 1x Cull Warthog",
+      duration: "7 Nights Accommodation",
       lodge: "Kikuyu Lodge",
-      species: "1x Impala, 1x Blesbuck, 1x Kudu, 1x Blue Wildebeest, 1x Springbuck",
+      species: "Kudu, Impala, Blesbuck, Springbuck, Warthog",
       features: [
         "Airport Pick-up & Drop-off (Port Elizabeth)",
         "Dedicated Professional Hunter & Tracker",
@@ -127,13 +125,35 @@ export default function Packages() {
     },
     {
       id: "3",
-      title: "The Big Game Monarch",
-      price: "$20,000",
-      rate2to1: "$19,000",
-      bonusNote: undefined,
-      duration: "11 Days / 10 Nights",
+      title: "Package 3",
+      price: "$13,000",
+      bonusNote: "Free: 2x Cull Impala, 2x Cull Warthog",
+      duration: "10 Nights Accommodation",
+      lodge: "Kikuyu or Emanzini Lodge",
+      species: "Kudu, Blue Wildebeest, Nyala, Impala, Blesbuck, Zebra",
+      features: [
+        "Airport Pick-up & Drop-off (Port Elizabeth)",
+        "Dedicated Professional Hunter & Tracker",
+        "Luxury Lodge Lodging",
+        "3 Meals per Day, Light Beverages & Laundry",
+        "Skinner & Field Preparation"
+      ],
+      excluded: [
+        "Rifle Hire & Ammunition",
+        "Gratuities / Tips",
+        "International Flights & Travel Insurance",
+        "Trophy Dip, Pack & Shipping"
+      ],
+      tag: "Package 3"
+    },
+    {
+      id: "4",
+      title: "Package 4",
+      price: "$28,000",
+      bonusNote: "Free: 1x Cull Blue Wildebeest, 1x Cull Warthog, 1x Cull Impala, 1x Cull Blesbuck",
+      duration: "10 Nights Accommodation",
       lodge: "Emanzini Lodge",
-      species: "1x Buffalo Bull (Under 38\"), 1x Kudu, 1x Blue Wildebeest, 1x Zebra, 1x Blesbuck, 1x Impala",
+      species: "Buffalo, Sable, Kudu, Impala, Blesbuck",
       features: [
         "Airport Pick-up & Drop-off (Port Elizabeth)",
         "Dedicated Professional Hunter & Tracker",
@@ -150,7 +170,7 @@ export default function Packages() {
       tag: "Ultimate Safari"
     },
     {
-      id: "4",
+      id: "media",
       title: "Video & Photo Package",
       price: "$1,300 - $2,800",
       rate2to1: "Based on hunting days",
@@ -295,7 +315,7 @@ export default function Packages() {
                   <h3 className="font-sans text-xl md:text-2xl font-bold text-white leading-tight uppercase min-h-[3.5rem]">
                     {pkg.title}
                   </h3>
-                  {pkg.id === "4" ? (
+                  {pkg.id === "media" ? (
                     <div className="flex flex-col gap-1.5 mt-4">
                       <div className="flex justify-between items-baseline">
                         <span className="text-2xl md:text-3xl font-bold text-amber-400 font-mono">{pkg.price}</span>
@@ -308,11 +328,7 @@ export default function Packages() {
                     <div className="flex flex-col gap-1.5 mt-4">
                       <div className="flex justify-between items-baseline">
                         <span className="text-2xl md:text-3xl font-bold text-amber-400 font-mono">{pkg.price}</span>
-                        <span className="text-[9px] text-stone-400 uppercase font-bold tracking-wider">1:1 Hunter / PH</span>
-                      </div>
-                      <div className="flex justify-between items-baseline border-t border-white/5 pt-1.5">
-                        <span className="text-xl md:text-2xl font-bold text-amber-400/80 font-mono">{pkg.rate2to1}</span>
-                        <span className="text-[9px] text-stone-500 uppercase font-bold tracking-wider">2:1 Hunter / PH</span>
+                        <span className="text-[9px] text-stone-400 uppercase font-bold tracking-wider">Package Value</span>
                       </div>
                       <span className="text-[9px] text-stone-600 font-light block">Per person</span>
                     </div>
@@ -337,7 +353,7 @@ export default function Packages() {
                   </div>
                   <div className="bg-black/35 p-3 rounded border border-amber-900/10 mt-2 border-solid">
                     <span className="text-[9px] uppercase text-amber-400 font-bold tracking-wider block mb-1">
-                      {pkg.id === "4" ? "Package Details:" : "Included Trophies:"}
+                      {pkg.id === "media" ? "Package Details:" : "Included Trophies:"}
                     </span>
                     <p className="text-xs text-amber-100 font-medium font-mono leading-relaxed">{pkg.species}</p>
                   </div>

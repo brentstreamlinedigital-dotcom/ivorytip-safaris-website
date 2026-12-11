@@ -180,9 +180,10 @@ export default function Contact() {
                     className="w-full bg-white/[0.03] text-white border border-white/10 rounded-md px-3.5 py-3 text-xs md:text-sm border-solid"
                   >
                     <option value="No preference" className="bg-[#1c130d] text-white">No preference</option>
-                    <option value="The Plains Game Starter" className="bg-[#1c130d] text-white">The Plains Game Starter — 6 Days / $4,100</option>
-                    <option value="The Savanna Classic" className="bg-[#1c130d] text-white">The Savanna Classic — 7 Days / $5,900</option>
-                    <option value="The Big Game Monarch" className="bg-[#1c130d] text-white">The Big Game Monarch — 11 Days / $20,000</option>
+                    <option value="Package 1" className="bg-[#1c130d] text-white">Package 1 — 7 Nights / $5,000</option>
+                    <option value="Package 2" className="bg-[#1c130d] text-white">Package 2 — 7 Nights / $7,000</option>
+                    <option value="Package 3" className="bg-[#1c130d] text-white">Package 3 — 10 Nights / $13,000</option>
+                    <option value="Package 4" className="bg-[#1c130d] text-white">Package 4 — 10 Nights / $28,000</option>
                     <option value="Custom Bespoke Hunt" className="bg-[#1c130d] text-white">Custom / Bespoke Hunt</option>
                   </select>
                 </div>
